@@ -1,3 +1,7 @@
 git测试
 
+<<<<<<< HEAD
 在master分支中修改
+=======
+在dev01中修改
+>>>>>>> 77112a1 (test for dev01)
